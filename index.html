@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Threejs Lava Buster | Thakuma.dev</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <a href="#">Thakuma.dev</a>
+        <p>Experiment 0381</p>
+    </nav>
+    <footer>
+        <p>Comment for the Source Code</p>
+        <p>Follow for more!</p>
+    </footer>
+    
+    <!-- Fallback message -->
+    <div id="error-message" style="display: none; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: white; text-align: center; z-index: 100;">
+        <h2>WebGL Not Supported</h2>
+        <p>Please try a modern browser with WebGL support</p>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="./script.js"></script>
+    
+    <script>
+        // WebGL availability check
+        if (!window.WebGLRenderingContext) {
+            document.getElementById('error-message').style.display = 'block';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+@font-face {
+    font-family: "Crayola";
+    src: url(./fonts/BoldCrayola-Regular.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    font-family: "Crayola";
+}
+
+nav, footer{
+    position: fixed;
+    left: 0;
+    width: 100vw;
+    padding: 2rem;
+    display: flex;
+    justify-content: space-between;
+    z-index: 2;
+}
+
+nav{
+    top: 0;
+}
+
+footer{
+    bottom: 0;
+}
+
+a, p{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #fff;
+    font-size: 12px;
+}
+
+nav p{
+    opacity: 0.5;
+}
+
